@@ -1,11 +1,10 @@
-# Future Mods
 ## Still an Idea
-### New Modules
+**New Modules**
 * Customized Ticket Queue
 
-### Ticket Status
+**Ticket Status**
 * Allow importing & exporting of Shapes to a file.
 
 ## Development Phase
-### New Modules
+**New Modules**
 * Message of the Day
