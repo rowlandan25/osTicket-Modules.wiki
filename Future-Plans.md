@@ -9,5 +9,8 @@
 **New Modules**
 * Message of the Day
 
+**Ticket Status**
+* Ability to update from osTicket version 1.8.x
+
 ## Alpha Testing
 * Ticket Status (Shapes, Statuses, and Colors)
