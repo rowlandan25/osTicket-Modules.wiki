@@ -8,3 +8,6 @@
 ## Development Phase
 **New Modules**
 * Message of the Day
+
+## Alpha Testing
+* Ticket Status (Shapes, Statuses, and Colors)
