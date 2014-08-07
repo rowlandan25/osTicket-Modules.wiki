@@ -4,6 +4,9 @@
 
 **Ticket Status**
 * Allow importing & exporting of Shapes to a file.
+* Add "triggers" (when you close a ticket, when you reply to a ticket, when the client replies to a ticket, when a client re-opens a ticket) to change the status
+* Add ability to change status and save it when adding internal note or posting a response.
+* Add option to show status on customer ticket view.
 
 ## Development Phase
 **New Modules**
