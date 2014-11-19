@@ -1,10 +1,13 @@
 # Build 1009
 **osTicket Version** v1.9.4
+
 **Module Version** v1.1
+
 **Release Type** Alpha (Pre-Release)
+
 **Release Date** November 18th, 2014
 
-Quick fix for bugs identified in Build 1008.
+_Quick fix for bugs identified in Build 1008._
 
 ### Included Modules
 * Status Colors & Shapes
