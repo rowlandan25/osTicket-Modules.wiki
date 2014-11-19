@@ -34,7 +34,7 @@ _Quick fix for bugs identified in Build 1008._
 # Build 1008
 **osTicket Version** v1.9.4
 
-**Module Version** v1.1
+**Module Version** [v1.1](https://github.com/rowlandan25/osTicket-Modules/releases/tag/v1.1-alpha.1008)
 
 **Release Type** Alpha (Pre-Release)
 
