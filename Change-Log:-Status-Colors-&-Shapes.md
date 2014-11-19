@@ -9,10 +9,10 @@
 
 _Quick fix for bugs identified in Build 1008._
 
-### Included Modules
+## Included Modules
 * Status Colors & Shapes
 
-### Modified Files
+## Modified Files
 * Main Directory
   * include
     * staff
