@@ -21,6 +21,7 @@ _Error checking to determine whether the database table exists before trying to 
       * tickets.inc.php
     * class.nav.php
   * scp
+    * admin.inc.php
     * modules.php
 
 ### Detailed Notes
