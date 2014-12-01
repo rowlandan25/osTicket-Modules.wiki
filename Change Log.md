@@ -1,7 +1,7 @@
 # Build 1010
 **osTicket Version** v1.9.4
 
-**Module Version** [v1.1.03](https://github.com/rowlandan25/osTicket-Modules/releases/tag/v1.1.03-alpha.1010)
+**Module Version** [v1.1.05](https://github.com/rowlandan25/osTicket-Modules/releases/tag/v1.1.05-alpha.1010)
 
 **Release Type** Alpha (Pre-Release)
 
