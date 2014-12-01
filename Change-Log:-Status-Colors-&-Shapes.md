@@ -1,3 +1,43 @@
+# Build 1010
+**osTicket Version** v1.9.4
+
+**Module Version** [v1.1](https://github.com/rowlandan25/osTicket-Modules/releases/tag/v1.1-alpha.1010)
+
+**Release Type** Alpha (Pre-Release)
+
+**Release Date** December 1st, 2014
+
+_Error checking to determine whether the database table exists before trying to create or grab from it._
+
+## Included Modules
+* Status Colors & Shapes (v1.1.03)
+
+## Modified Files
+* Main Directory
+  * include
+    * staff
+      * modules.inc.php
+      * modules-changelog.inc.php
+      * tickets.inc.php
+    * class.nav.php
+  * scp
+    * modules.php
+
+### Detailed Notes
+The purpose of Build 1010 is to add error checking in order to remove sql errors.  This error checking occurred in two locations: table creation and navigation.
+
+#### Table Creation
+When a table is created, the module pack will now query the database table information_schema.tables and lookup the table it is trying to create.  If the query returns a result (returns value of 1), the table is not created, but no error is thrown.  This value is saying that a table already exists with that name in that database.  If the query returns no result (returns value of 0), the table is created.  So long as no error occurs (such as the information_schema.tables query failing), the dbCreationTable function will return true, regardless of whether the table was created or not.
+
+#### Navigation
+In class.nav.php and in modules.php, before performing a query on the Module List table, it will check to see if the table exists.  All sets of code queries the config table to see if the system build is to at least 1010.  If the system is at 1010, the tables have been initialized and we can continue on.
+
+### Bug Fixes
+* GitHub Issue #20: Found that a missing semi-colon (;) was causing the border color to not show properly in the ticket queue.
+* GitHub Issue #21: See the detailed notes above.
+
+***
+
 # Build 1009
 **osTicket Version** v1.9.4
 
